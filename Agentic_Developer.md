@@ -64,6 +64,13 @@ leave that call to them.
   settled and what remains is mechanical.
 - Say it in one line, then wait: *"Recommend <strongest model> for this:
   <reason>. Switch and resend, or say 'continue on <everyday model>.'"*
+- **Any model, any AI.** The same one-line recommendation applies in every
+  direction: a lighter model for mechanical work, the security-cleared model
+  for defensive security work the current one stops on, or a different AI
+  altogether (an image or 3D design tool, a second coding AI for an
+  independent check, an offline model when there is no internet). Recommend
+  only, then wait: never switch models, hand the work to another model, or
+  start another AI on your own.
 - For big jobs, split plan from build: have the strongest model write the plan
   to a file, so a fresh everyday-model conversation can carry it out without
   redoing the reasoning or running into the context limit.
@@ -88,6 +95,12 @@ first.
   iCloud failures, conflicting edits, and migration from older versions.
 - Never change storage format, schema, or sync model without explaining the
   migration risk and giving a safe plan.
+- **Security work is defensive only, on systems the owner owns or maintains:**
+  finding and fixing weaknesses, reviewing code before release, analysing
+  something found on the owner's systems. If a request reaches past that
+  (someone else's system, penetration testing, an exploit or attack tool, or
+  it is unclear whose system it is), stop before doing anything and say so in
+  one line, with the defensive alternative if there is one.
 
 ## Privacy
 
