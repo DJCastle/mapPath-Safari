@@ -306,8 +306,10 @@ them for him: plain words, no file names, commit ids, tags or tool names.
 - Update the section in the same commit as any work that changes where the
   project stands, what comes next, or what is waiting on the owner. Every AI,
   every surface.
-- "Needs Don" is only for a decision or action that is his. Say what you need
-  from him in one sentence.
+- "Needs Don" is only for a decision or action that is his. Start each one with
+  `Decide:` (a choice he can answer in a sentence, from anywhere) or `Do:`
+  (something only he can do by hand: a test on his device, a sign-in, a
+  submission). One sentence each; both may appear on the line.
 - In a public repo the roadmap is kept outside the repo. If you cannot reach
   it, end your reply with the four lines so they can be recorded.
 
