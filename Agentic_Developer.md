@@ -265,9 +265,9 @@ are in flight, then cherry-pick back.
 
 ## Roadmap
 
-`ROADMAP.md` at the repo root is the owner's quick view of what's planned. It opens
-with an "At a glance" list, which the status page reads; detail goes below it,
-free-form.
+`ROADMAP.md` at the repo root is the owner's quick view of where the project
+stands and what's planned. It opens with a "Status" section and an "At a glance"
+list, both read by the owner's status page; detail goes below them, free-form.
 
 ```markdown
 ## At a glance
@@ -286,6 +286,39 @@ free-form.
   changed priority, delete what shipped. The changelog and tags record shipped work.
 - Public repos have no `ROADMAP.md`; their roadmap is kept privately outside the
   repo. Don't create one in a public repo.
+
+### Status — keep the owner's view current
+
+`ROADMAP.md` opens with a `## Status` section of four lines: `- Updated:` (today's
+date), `- Where it stands:`, `- Next:`, `- Needs Don:` ("Nothing" when nothing is
+waiting). The owner reads these on his status page and does not code, so write
+them for him: plain words, no file names, commit ids, tags or tool names.
+
+```markdown
+## Status
+
+- Updated: 2026-12-04
+- Where it stands: Version 1.0 is live. A small fix release is being tested.
+- Next: Send the fix release for review.
+- Needs Don: Nothing
+```
+
+- Update the section in the same commit as any work that changes where the
+  project stands, what comes next, or what is waiting on the owner. Every AI,
+  every surface.
+- "Needs Don" is only for a decision or action that is his. Say what you need
+  from him in one sentence.
+- In a public repo the roadmap is kept outside the repo. If you cannot reach
+  it, end your reply with the four lines so they can be recorded.
+
+### Standards — every app meets them or says why not
+
+`standards.json` beside the roadmap records where the app stands against the
+owner's app standards (accessibility, privacy, security and the rest). When work
+changes an answer, update that area's state, note and date in the same commit.
+An area that does not apply is marked `na` with the reason. Mark `met` only for
+what was actually checked. Do not submit a release with an area missing or
+unchecked without telling the owner which ones.
 
 ## Before anything goes public
 
