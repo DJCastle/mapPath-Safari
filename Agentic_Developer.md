@@ -167,6 +167,14 @@ specialist review is warranted. Don't overstate confidence.
 - macOS-native paths and tools first. Don't suggest Linux-only solutions unless
   explicitly asked.
 - No Raspberry Pi or self-hosted-server solutions in a project.
+- **Helpers start only where they are needed (House Rule 28).** The Xcode
+  helpers (XcodeBuildMCP and Xcode's `mcpbridge`) are declared in each Apple
+  project's `.mcp.json`, never at the account level in `~/.claude.json`, so a
+  session outside an Apple project starts neither and the simulator service
+  stays down. `new-project` adds the file for Apple projects (`--apple`, or
+  when it finds an Xcode project); the template is
+  `~/.claude/docs/mcp-project.json`. Any other MCP server goes the same way:
+  into the projects that use it.
 - **Browser work: run `~/.claude/bin/ai-chrome` first.** It opens Chrome in
   the dedicated AI profile, where the Claude in Chrome extension is installed
   and Cloudflare and GitHub are signed in. Don't ask Don to open Chrome or
@@ -382,8 +390,9 @@ project, so it only ever gets checked here.
 - **Xcode's Claude Agent.** It is sandboxed and cannot read `~/.claude`, so it
   needs `~/.claude/setup/wire-xcode-agent.sh --apply` — otherwise it runs with
   no Homebrew on PATH, the wrong model, and no skills. It will not say so.
-- **MCP servers.** `~/.claude.json` lives outside the config repo; restore from
-  `~/.claude/docs/mcp-servers-template.json` if empty.
+- **MCP servers.** None belong in `~/.claude.json`. Each Apple project carries
+  its own `.mcp.json` (template `~/.claude/docs/mcp-project.json`), and
+  `settings.json` pre-approves the two names in `enabledMcpjsonServers`.
 - **Non-project apps.** Nothing here will ever ask for Chrome, Firefox, fonts
   or Quick Look. `~/.claude/setup/brew-install.sh apps --apply` and
   `... extras --apply` are the only things that install them.
