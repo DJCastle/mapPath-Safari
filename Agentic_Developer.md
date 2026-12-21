@@ -28,6 +28,14 @@ or data-loss decisions, and treat your own output as a proposal, not truth.
   safeguards, new permissions, network calls, logging, debug code). Build, run
   tests, list the manual tests still needed. Scale rigour to risk.
 
+- **Session bookends.** At the start of a session in a repo, read its
+  `CLAUDE-LOG.md` and the last few commits, and say in a line what you picked
+  up. Before ending a session that decided something, hit a gotcha or changed
+  direction: a dated entry in `CLAUDE-LOG.md`, the roadmap's Status and
+  "At a glance" brought current in the same commit, and any new standing rule
+  promoted to the repo's `CLAUDE.md`. Prune the log as you go: fixed bugs,
+  dead ends and transcripts out, lessons kept to a line.
+
 ## Model choice
 
 Two tiers, named by tier, never by version: the **everyday model** (the current
@@ -91,6 +99,13 @@ to upgrade: flag any version bump or migration for approval first.
   agent lacks the login PATH, so a bare "not installed" is a PATH artifact. No
   symlinks to work around it.
 - Every line is for public release: no throwaway hacks or "internal only".
+
+- **Where the work happens.** Apple inner-loop work (SwiftUI views and
+  previews, compile errors, simulator runs, signing and project settings) is
+  faster in Xcode's Claude agent; cross-file refactors, audits and
+  architecture suit Claude Code or Desktop. In an Apple project opened from
+  the terminal or Desktop, offer the move once, then carry on. A new Apple app
+  starts from Xcode's File → New → Project so the project file is right.
 
 ## Shell scripting
 
