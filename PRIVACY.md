@@ -1,12 +1,12 @@
 # Privacy Policy — Map Path
 
-**Last updated:** December 20, 2026
+**Last updated:** December 21, 2026
 
 This file mirrors the page at https://codecraftedapps.com/extensions/map-path/privacy.html, which is the version that governs; the website is updated first and this copy follows it.
 
 **This is the Privacy Policy for Map Path.** Part 1 is about Map Path alone. Part 2 is the general CodeCraftedApps privacy policy that applies to everything we publish. Where the two differ about the product’s facts, Part 1 governs for Map Path; the general sections on your rights, our responsibility and the law always apply.
 
-Part 1 updated December 20, 2026. Part 2 updated December 20, 2026.
+Part 1 updated December 20, 2026. Part 2 updated December 21, 2026.
 
 ## Part 1: Map Path
 
@@ -72,7 +72,7 @@ We use this information only to run the Products, answer you, fix problems and m
 
 ### 4. What we do not do
 
-We do not sell, rent or trade personal information. We add no analytics, advertising or tracking of our own to any Product or to this website, and our Products contain no third-party analytics or advertising code; the only figures we see are the store and Cloudflare aggregates described in section 3. We do not build profiles and we do not make automated decisions about you. We share personal information only with the service providers named on this page, as needed to deliver a Product or an email; when the law requires it; to protect someone’s safety or our rights; or with your consent.
+We do not sell, rent or trade personal information. We add no analytics, advertising or tracking of our own to any Product or to this website, and to our knowledge our Products contain no third-party analytics or advertising code. If we learn that a component we use does this, we will remove it or say so on that Product's page. The only figures we see are the store and Cloudflare aggregates described in section 3. We do not build profiles and we do not make automated decisions about you. We share personal information only with the service providers named on this page, as needed to deliver a Product or an email; when the law requires it; to protect someone’s safety or our rights; or with your consent.
 
 ### 5. How long we keep it
 
@@ -98,7 +98,7 @@ We take reasonable care with the information we hold, and our Products are desig
 
 ### 9. Children
 
-Our Products and this website are not directed at children under 13, and we do not knowingly collect personal information from them. If you believe a child has sent us personal information, email us and we will delete it.
+Our Products and this website are not directed at children under 13, or under the age at which you can consent to the use of your data where you live (up to 16 in parts of the EU), and we do not knowingly collect personal information from them. If you believe a child has sent us personal information, email us and we will delete it.
 
 ### 10. The third parties involved
 
