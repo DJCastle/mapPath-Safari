@@ -25,14 +25,14 @@
 # so the listing cannot drift from what was built.
 set -euo pipefail
 
-ROOT="/Users/doncastle/Developer/Projects/mapPath-Safari"
-ASC="/Users/doncastle/Developer/devConfig/bin/asc-api"
-ASC_DIR="/Users/doncastle/.private/asc"
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+ASC="${ASC:-$HOME/Developer/devConfig/bin/asc-api}"
+ASC_DIR="${ASC_DIR:-$HOME/.private/asc}"
 PY="/usr/bin/python3"
 APP_ID="6777889296"                       # Map Path: Open in Apple Maps
 BUNDLE_ID="com.doncastle.mappath"
 SHOTS="$ROOT/screenshots"
-ARCHIVES="/Users/doncastle/Library/Developer/Xcode/Archives"
+ARCHIVES="$HOME/Library/Developer/Xcode/Archives"
 WHATS_NEW="$ROOT/work/whats-new.txt"
 
 # Which framed files fill which App Store Connect slot. One set per platform

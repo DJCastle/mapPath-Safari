@@ -25,7 +25,7 @@ which keeps permissions minimal and the privacy story airtight.
 | Google Maps   | `google.com/maps`, `maps.google.com`, `/maps/search`, `/maps/dir`, `@lat,lng` |
 | Waze          | `waze.com/ul?ll=`, `?q=` |
 | Bing Maps     | `bing.com/maps?q=`, `cp=lat~lng` |
-| HERE WeGo     | `wego.here.com/?map=`, `here.com` |
+| HERE WeGo     | `wego.here.com/?map=`, `share.here.com` |
 | `geo:` URIs   | `geo:lat,lng`, `geo:0,0?q=Place+Name` |
 | Raw coords    | `q=lat,lng`, `ll=lat,lng` |
 
@@ -88,4 +88,6 @@ Extensions (local testing only).
 
 ## License
 
-[MIT](LICENSE) © CodeCrafted Apps
+[MIT](LICENSE) © CodeCrafted Apps, for the code in this repository.
+
+The name "Map Path", its icon and the App Store screenshots are not part of the licence: you may build and change the code, but please ship your own version under a different name and icon.
