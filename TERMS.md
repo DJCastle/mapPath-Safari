@@ -1,12 +1,12 @@
 # Terms of Service — Map Path
 
-**Last updated:** December 20, 2026
+**Last updated:** December 21, 2026
 
 This file mirrors the page at https://codecraftedapps.com/extensions/map-path/terms.html, which is the version that governs; the website is updated first and this copy follows it.
 
 **This is the Terms of Service for Map Path.** Part 1 is about Map Path alone. Part 2 is the general CodeCraftedApps terms of service that applies to everything we publish. Where the two differ about the product’s facts, Part 1 governs for Map Path; the general sections on your rights, our responsibility and the law always apply.
 
-Part 1 updated December 20, 2026. Part 2 updated December 20, 2026.
+Part 1 updated December 20, 2026. Part 2 updated December 21, 2026.
 
 ## Part 1: Map Path
 
@@ -54,7 +54,7 @@ Each Product has its own page with a Part 1 that states the facts about that Pro
 
 By downloading, installing, running or using a Product, or by using this website, you agree to these Terms. If you do not agree, do not use the Product. Where a Product asks you to confirm a warning or to agree to something at setup, that confirmation is part of your agreement with us. Our [Privacy Policy](https://codecraftedapps.com/privacy.html) explains how we handle information; it is a notice, not a contract term.
 
-You must be at least 13 years old to use our Products. If you are under the age at which you can agree to a contract where you live, a parent or guardian must agree to these Terms for you. Our Products are not directed at children.
+Our Products are not directed at children. If you are under the age at which you can agree to a contract where you live, a parent or guardian must agree to these Terms for you.
 
 ### 3. How our products reach you
 
