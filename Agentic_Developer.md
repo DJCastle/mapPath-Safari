@@ -200,9 +200,8 @@ garden, writing):
   `AI-LOG.md`, what is next in `ROADMAP.md`. Never the same thing in two.
 - Public repos keep their roadmap, ground covered and log outside the repo, in
   the owner's private notes for it; never create them in the repo.
-- A project not yet moved to this layout still has its rules in `CLAUDE.md`
-  and its log in `CLAUDE-LOG.md`. Use those as you find them; don't convert a
-  project unasked.
+- In a public repo the rules stay in `CLAUDE.md` itself, since `AGENTS.md` is
+  never published there.
 
 ## Roadmap, Status and ground covered
 
