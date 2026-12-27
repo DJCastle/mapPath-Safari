@@ -29,11 +29,11 @@ or data-loss decisions, and treat your own output as a proposal, not truth.
   tests, list the manual tests still needed. Scale rigour to risk.
 
 - **Session bookends.** At the start of a session in a repo, read its
-  `CLAUDE-LOG.md` and the last few commits, and say in a line what you picked
-  up. Before ending a session that decided something, hit a gotcha or changed
-  direction: a dated entry in `CLAUDE-LOG.md`, the roadmap's Status and
-  "At a glance" brought current in the same commit, and any new standing rule
-  promoted to the repo's `CLAUDE.md`. Prune the log as you go: fixed bugs,
+  `AI-LOG.md`, the top of `GROUND-COVERED.md` and the last few commits, and say
+  in a line what you picked up. Before ending a session that decided something,
+  hit a gotcha or changed direction: a dated entry in `AI-LOG.md`, the roadmap
+  and `GROUND-COVERED.md` current in the same commit, and any new standing rule
+  promoted to the repo's `AGENTS.md`. Prune the log as you go: fixed bugs,
   dead ends and transcripts out, lessons kept to a line.
 
 ## Model choice
@@ -181,11 +181,33 @@ pushed tag never moves. `main` is always the next release: bump the version at
 cycle start. X.0 big change, X.Y feature, X.Y.Z quick fix. No standing release
 branches; hotfix from the tag only when two versions are in flight.
 
-## Roadmap and Status
+## The project's five files
 
-`ROADMAP.md` at the repo root is the owner's view. It opens with `## Status`,
-then `## At a glance`; detail goes below, free-form. Public repos keep theirs
-outside the repo; don't create one there.
+Every project keeps the same files in its root, whatever it is (app, site,
+garden, writing):
+
+| File | Holds | Written for |
+|---|---|---|
+| `README.md` | What this is and how the files work | Anyone |
+| `ROADMAP.md` | Where it stands and what is ahead | The owner and any AI |
+| `GROUND-COVERED.md` | What has been done | The owner and any AI |
+| `AI-LOG.md` | Why it was done that way, and what to avoid | Any AI |
+| `AGENTS.md` | The rules any AI follows here | Any AI |
+
+- `CLAUDE.md` beside them is one line, `@AGENTS.md`. Keep it: Xcode's built-in
+  Claude does not read `AGENTS.md` by itself. Project rules go in `AGENTS.md`.
+- One fact, one file: what was done goes in `GROUND-COVERED.md`, why in
+  `AI-LOG.md`, what is next in `ROADMAP.md`. Never the same thing in two.
+- Public repos keep their roadmap, ground covered and log outside the repo, in
+  the owner's private notes for it; never create them in the repo.
+- A project not yet moved to this layout still has its rules in `CLAUDE.md`
+  and its log in `CLAUDE-LOG.md`. Use those as you find them; don't convert a
+  project unasked.
+
+## Roadmap, Status and ground covered
+
+`ROADMAP.md` is the owner's view. It opens with `## Status`, then
+`## At a glance`; detail goes below, free-form.
 
 ```markdown
 ## Status
@@ -205,16 +227,25 @@ outside the repo; don't create one there.
 - update: Move settings to a sheet
 ```
 
+- **Keep both files live.** Update the roadmap and `GROUND-COVERED.md` as each
+  step finishes, not at the end of the session, so the owner or another AI can
+  see where things stand at any moment. They are committed with the work.
 - **Status — keep the owner's view current.** Four lines, plain words, no file
-  names, commit ids, tags or tool names. Update them in the same commit as any
-  work that changes where the project stands, what comes next or what waits on
-  the owner. "Needs Don" is only his decisions and actions: `Decide:` (a
-  choice he can answer in a sentence) or `Do:` (something only he can do by
-  hand). "Nothing" when nothing waits. If you can't reach the roadmap, end
-  your reply with the four lines.
+  names, commit ids, tags or tool names. Update them whenever work changes
+  where the project stands, what comes next or what waits on the owner.
+  "Needs Don" is only his decisions and actions: `Decide:` (a choice he can
+  answer in a sentence) or `Do:` (something only he can do by hand).
+  "Nothing" when nothing waits. If you can't reach the roadmap, end your
+  reply with the four lines.
 - **At a glance:** one line per item, `kind: text` with optional ` · effort`
   and ` · version`; kind is `feature`, `fix` or `update`; effort XS, S, M, L.
-  Add what's newly planned, move what changed priority, delete what shipped.
+  Add what's newly planned, move what changed priority, and move what is
+  finished to `GROUND-COVERED.md`.
+- **Ground covered:** newest first, a `## YYYY-MM-DD` heading per day, one line
+  per finished thing as `Label: what changed` (Layout, Design, Fix, Feature,
+  Setup, Legal, Release). Plain words by the same standard as Status. Record
+  only what was really done in that session; never fill it in from memory or
+  from the git history.
 - **Standards:** `standards.json` beside the roadmap records where the app
   stands against the owner's app standards. When work changes an answer,
   update that area in the same commit. Mark `met` only for what was checked;
