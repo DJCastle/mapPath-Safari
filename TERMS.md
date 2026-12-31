@@ -1,12 +1,12 @@
 # Terms of Service — Map Path
 
-**Last updated:** December 21, 2026
+**Last updated:** December 31, 2026
 
 This file mirrors the page at https://codecraftedapps.com/extensions/map-path/terms.html, which is the version that governs; the website is updated first and this copy follows it.
 
 **This is the Terms of Service for Map Path.** Part 1 is about Map Path alone. Part 2 is the general CodeCraftedApps terms of service that applies to everything we publish. Where the two differ about the product’s facts, Part 1 governs for Map Path; the general sections on your rights, our responsibility and the law always apply.
 
-Part 1 updated December 20, 2026. Part 2 updated December 21, 2026.
+Part 1 updated December 20, 2026. Part 2 updated December 31, 2026.
 
 ## Part 1: Map Path
 
@@ -42,7 +42,7 @@ Map Path is distributed through the Apple App Store under Apple’s [Licensed Ap
 
 ## Part 2: General terms of service for everything CodeCraftedApps publishes
 
-**In plain words.** These Terms were rewritten on December 20, 2026 and apply to anyone who was already using a Product from January 3, 2027; for everyone else they apply now. Everything CodeCraftedApps publishes is provided as is. Some of it is free and some is paid, but none of it comes with a promise that it is free of errors or that it will do what you expect. Keep your own backups, read what a tool does before you run it, and use it at your own risk. Where the law lets us, our responsibility for any loss is limited, usually to what you paid or a small fixed amount, whichever is more. Some rights the law gives you cannot be limited, and nothing here tries to. The rest of this page sets this out in the words a court expects.
+**In plain words.** These Terms were rewritten on December 20, 2026 and apply to anyone who was already using a Product from January 3, 2027; for everyone else they apply now. **On December 31, 2026 we added three things, which are material changes and take effect on January 15, 2027:** a one-year time limit for claims and a waiver of jury trials and class actions (both in section 15), and a paragraph about feedback you send us (in section 5). They do not affect anything that happened before that date. Everything CodeCraftedApps publishes is provided as is. Some of it is free and some is paid, but none of it comes with a promise that it is free of errors or that it will do what you expect. Keep your own backups, read what a tool does before you run it, and use it at your own risk. Where the law lets us, our responsibility for any loss is limited, usually to what you paid or a small fixed amount, whichever is more. Some rights the law gives you cannot be limited, and nothing here tries to. The rest of this page sets this out in the words a court expects.
 
 ### 1. Who we are and what these terms cover
 
@@ -81,6 +81,8 @@ Subject to these Terms, we grant you a personal, non-exclusive, non-transferable
 Where a Product’s code is open source, the licence in its repository governs that code in full, including every right it gives you to use, copy, change, sell and redistribute it, and nothing here narrows that. The Product’s name and icon are our branding, not part of the code licence; a copy or fork you distribute must not use them in a way that suggests it is ours.
 
 Apple, Mac, iPhone, Apple Watch, Safari and HealthKit are trademarks of Apple Inc. Chrome and Google are trademarks of Google LLC. Firefox is a trademark of the Mozilla Foundation. Microsoft Edge is a trademark of Microsoft Corporation. We are not affiliated with or endorsed by any of them.
+
+**Feedback.** If you send us an idea, suggestion or bug report about a Product, you agree that we may use it freely, in any Product and for any purpose, without owing you payment or credit and without any duty to keep it confidential. You still own what you sent, and we are not obliged to act on it. Code you contribute to one of our open-source repositories is instead covered by that repository’s licence.
 
 ### 6. Acceptable use
 
@@ -127,6 +129,10 @@ We may update these Terms. The date at the top of each page says when the genera
 ### 15. Governing law and disputes
 
 These Terms are governed by the laws of the State of Nevada, United States, without regard to its conflict-of-law rules. Before bringing a claim, please write to us at support@codecraftedapps.com and give us 30 days to put things right; that is a request, not a condition, and you may go to a court or a regulator at any time. Any dispute that is not resolved informally will be brought in the state and federal courts located in Nevada, and you and we both agree to their jurisdiction. If you live somewhere whose consumer-protection law gives you rights, or a court, that this section cannot take away, this section does not take them away.
+
+**Time limit for claims.** To the extent the law allows, any claim arising out of or relating to a Product, this website or these Terms must be brought within one year after the person bringing it first knew, or reasonably should have known, of the facts behind it. After that the claim is permanently barred. This applies to your claims against us and to ours against you. It does not shorten any period that the law where you live does not allow to be shortened, and it does not apply to the liabilities listed in the first paragraph of section 11.
+
+**No jury trial and no class actions. To the extent the law allows, you and we each give up the right to a trial by jury in any dispute arising out of or relating to a Product, this website or these Terms, and each agree to bring claims only on our own behalf, not as a plaintiff or member in a class, collective or representative action.** If you live somewhere that does not allow one of these waivers, that waiver does not apply to you and the rest of this section still does. Nothing here stops you from complaining to a regulator or a consumer-protection agency.
 
 ### 16. General
 
