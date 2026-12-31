@@ -3,6 +3,12 @@
 All notable changes to Map Path are documented here.
 Format loosely follows [Keep a Changelog](https://keepachangelog.com/).
 
+## Unreleased
+
+- **The popup links to the Terms and the Privacy policy.** Two links join
+  the footer line beside "help & FAQ"; they open the pages on
+  codecraftedapps.com and do nothing until tapped. Not yet seen on a device.
+
 ## [1.2.2] - 2026-11-02
 
 The iPhone Duo release. The parser is untouched, so every link that
