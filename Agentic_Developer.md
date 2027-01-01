@@ -169,8 +169,8 @@ line and offer to fix it in that update.
 - Commit after each finished change, without asking, and say "Committed:
   <what>". Never commit broken work; on a switch mid-change, say what's left.
   Commit before handing a repo to another AI, and before a risky change.
-- Push when the topic changes or at session end: "Pushed — moving on to
-  <topic>." Site repos (Cloudflare Workers sites) push to a work branch, never
+- Push each commit as you go, without asking, and say "Pushed: <what>".
+  Site repos (Cloudflare Workers sites) push to a work branch, never
   `main`. Public repos get the personal-info scan first. Changes not made in
   this session are left out and named.
 
